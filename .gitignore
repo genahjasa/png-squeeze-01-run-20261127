@@ -1,0 +1,13 @@
+# png-squeeze entry: keep the repository to source only.
+# Local run outputs (never part of the entry).
+out/
+outputs/
+# Scratch and profiling copies of the program.
+prof*.mjs
+v*.mjs
+# Editor and OS leftovers.
+*.swp
+.DS_Store
+Thumbs.db
+# Node artefacts (the entry needs no install, so none should appear).
+node_modules/
